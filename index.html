@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>Sempro — Presentation Realm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span><span>REALM<span class="brand-dim">/</span>SEMPRO</span></a>
+    <div class="top-meta"><span class="status-dot"></span> PRESENTATION MODE <span class="meta-divider">/</span> <span id="clock">--:--</span></div>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-label="Toggle ambience"><span>♫</span><span id="soundLabel">SOUND OFF</span></button>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR KNOWLEDGE ADVENTURE</div>
+        <h1>SEMINAR<br><span>PROPOSAL</span><i class="title-cursor"></i></h1>
+        <p class="hero-desc">A small realm for a big idea. Explore the presentation, discover each chapter, and follow the journey of this research.</p>
+        <div class="hero-tags"><span>✧ RESEARCH JOURNEY</span><span>✧ CHAPTER BASED</span><span>✧ 2D REALM</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="moon"></div><div class="pixel-star star-a">✦</div><div class="pixel-star star-b">✧</div>
+        <div class="floating-book"><div class="book-spine"></div><div class="book-rune">ᚱ</div><div class="book-lines"></div></div>
+        <div class="platform platform-back"></div><div class="platform platform-front"></div>
+        <div class="tiny-crystal crystal-a"></div><div class="tiny-crystal crystal-b"></div>
+        <div class="art-caption">ARCHIVE OF IDEAS <span>LV. 01</span></div>
+      </div>
+    </section>
+
+    <section class="presentation-section" id="presentation">
+      <div class="section-heading">
+        <div><div class="section-kicker">01 / MAIN QUEST</div><h2>The Presentation</h2></div>
+        <div class="section-note">OPEN THE ARCHIVE <span>↘</span></div>
+      </div>
+      <div class="presentation-frame">
+        <div class="frame-top">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <div class="file-label"><span class="file-icon">▤</span><span id="fileName">SEMPRO.PPTX</span></div>
+          <div class="frame-state"><span class="status-dot"></span> ARCHIVE READY</div>
+        </div>
+        <div class="slide-stage" id="slideStage">
+          <div class="empty-state" id="emptyState">
+            <div class="empty-emblem">▤</div>
+            <div class="pixel-label">PRESENTATION SLOT</div>
+            <h3>Your story starts here.</h3>
+            <p>Letakkan file <strong>sempro.pptx</strong> di folder yang sama dengan <code>index.html</code>, lalu tekan tombol di bawah.</p>
+            <label class="primary-button upload-button"> <span>＋</span> LOAD PRESENTATION <input type="file" id="pptxInput" accept=".pptx"></label>
+            <div class="empty-hint">SUPPORTED FILE · .PPTX</div>
+          </div>
+          <div id="pptxContainer" class="pptx-container" hidden></div>
+          <div class="loading-state" id="loadingState" hidden><div class="loader-crystal"></div><span>OPENING THE ARCHIVE...</span></div>
+          <div class="error-state" id="errorState" hidden></div>
+        </div>
+        <div class="frame-bottom">
+          <div class="slide-controls">
+            <button class="icon-button" id="prevSlide" disabled aria-label="Previous slide">←</button>
+            <span class="slide-count"><b id="currentSlide">—</b><span>/</span><span id="totalSlides">—</span></span>
+            <button class="icon-button" id="nextSlide" disabled aria-label="Next slide">→</button>
+          </div>
+          <div class="frame-hint">USE ARROW KEYS TO NAVIGATE</div>
+          <button class="text-button" id="fullscreenBtn" disabled>⛶ FULLSCREEN</button>
+        </div>
+      </div>
+      <div class="upload-row"><span>FILE NOT LOADED?</span><label class="subtle-link">Choose another .pptx <input type="file" id="replaceInput" accept=".pptx"></label><span class="upload-separator">·</span><span class="upload-tip">For automatic loading, name your file <b>sempro.pptx</b>.</span></div>
+    </section>
+
+    <section class="chapters-section" id="chapters">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / SIDE QUESTS</div><h2>Explore the Chapters</h2></div>
+        <div class="section-note">MORE TO DISCOVER <span>✧</span></div>
+      </div>
+      <p class="section-intro">Materi tambahan di luar slide utama. Setiap kartu bisa kamu ubah, gandakan, atau tambahkan sesuai kebutuhan.</p>
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter-card featured" data-chapter="01">
+          <div class="card-topline"><span>CHAPTER 01</span><span class="card-symbol">✧</span></div>
+          <div class="chapter-icon icon-scroll">▤</div><h3>Latar Belakang</h3>
+          <p>Tambahkan konteks masalah, kondisi saat ini, dan alasan penelitian dilakukan.</p>
+          <button class="chapter-open" data-title="Latar Belakang" data-content="Tuliskan konteks masalah, kondisi yang terjadi, kesenjangan antara kondisi ideal dan kenyataan, serta alasan penelitian ini penting dilakukan.">OPEN CHAPTER <span>↗</span></button>
+        </article>
+        <article class="chapter-card" data-chapter="02">
+          <div class="card-topline"><span>CHAPTER 02</span><span class="card-symbol">⌖</span></div>
+          <div class="chapter-icon icon-target">◎</div><h3>Rumusan & Tujuan</h3>
+          <p>Uraikan pertanyaan penelitian, tujuan, serta manfaat yang ingin dicapai.</p>
+          <button class="chapter-open" data-title="Rumusan & Tujuan" data-content="Tambahkan rumusan masalah, tujuan penelitian, manfaat teoritis, dan manfaat praktis penelitian.">OPEN CHAPTER <span>↗</span></button>
+        </article>
+        <article class="chapter-card" data-chapter="03">
+          <div class="card-topline"><span>CHAPTER 03</span><span class="card-symbol">⌘</span></div>
+          <div class="chapter-icon icon-tech">⌘</div><h3>Metode & Teknologi</h3>
+          <p>Jelaskan metode pengembangan, tools, teknologi, dan rancangan sistem.</p>
+          <button class="chapter-open" data-title="Metode & Teknologi" data-content="Tuliskan metode penelitian atau pengembangan sistem, tahapan pengerjaan, perangkat lunak, bahasa pemrograman, framework, dan teknologi pendukung.">OPEN CHAPTER <span>↗</span></button>
+        </article>
+        <article class="chapter-card add-card" id="addChapterCard">
+          <div class="add-plus">＋</div><h3>New Chapter</h3><p>Tambahkan poin atau materi baru ke dalam perjalanan presentasimu.</p>
+          <button class="chapter-open" id="addChapterBtn">CREATE CHAPTER <span>＋</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="notes-section">
+      <div class="notes-panel">
+        <div class="notes-icon">✎</div>
+        <div><div class="section-kicker">FIELD NOTES / 03</div><h2>Keep a note of it.</h2><p>Area bebas untuk catatan penting, pertanyaan dosen, atau hal-hal yang ingin kamu ingat saat presentasi.</p></div>
+        <textarea id="fieldNotes" placeholder="Tulis catatanmu di sini..."></textarea>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>✦ REALM / SEMPRO</span><span>MADE FOR THE NEXT CHAPTER <b>◆</b></span></footer>
+
+  <div class="modal-backdrop" id="chapterModal" hidden>
+    <div class="chapter-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="section-kicker">ARCHIVE ENTRY</div><h2 id="modalTitle">Chapter</h2><div class="modal-rule"></div>
+      <div id="modalContent" class="modal-content"></div>
+      <button class="primary-button modal-ok" id="modalOk">GOT IT <span>↗</span></button>
+    </div>
+  </div>
+  <script type="module" src="assets/js/app.js?v=5"></script>
+</body>
+</html>
